@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6d28d9,4c1d95&height=200&section=header&text=Salem%20Ismail&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=6d28d9,000000&text=Salem%20Ismail&fontColor=ffffff&fontAlign=50&fontSize=60&fontAlignY=35&animation=fadeIn&desc=CS%20Security%20Specialization%20|%20Security%20Engineering%20Intern%20at%20Scotiabank&descSize=16&descAlignY=53" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+efficient%2C+scalable+apps+%F0%9F%9A%80;Full-stack+%7C+AI-driven+solutions+%F0%9F%A4%96;Always+learning%2C+always+shipping+%F0%9F%93%A6)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+at+the+intersection+of+AI+%26+Security;Security+Engineering+%7C+IAM+%7C+Full-stack;Always+learning%2C+always+shipping+%F0%9F%93%A6)](https://git.io/typing-svg)
 
 <br/>
 
@@ -16,14 +16,15 @@
 
 ## 👤 About Me
 
-I'm a Computer Science student who gets genuinely excited about building things, whether that's a polished front-end, a full-stack app, an AI-powered tool, or diving into cybersecurity concepts. I like understanding systems deeply and I'm always chasing the next thing worth learning.
+Computer Science student at Queen's University specializing in Security, focused on building at the intersection of AI and security.
 
-When I'm not coding, I'm exploring new frameworks, experimenting with AI tooling, or working toward my next shipped project.
+Currently interning at **Scotiabank** on the Security Engineering (CIAM) team and building **PromptSentry**, an open-source LLM security proxy that blocks prompt injection, jailbreaks, and PII leakage in real time.
 
-- 🎓 Currently studying **Computer Science**
-- 💼 Open to **internships & entry-level opportunities**
-- 🌱 Always experimenting with new technologies
-- 📬 Reach me at **[LinkedIn](https://www.linkedin.com/in/salem-ismail/)**
+- 🎓 **Queen's University** -- Computer Science, Security Specialization
+- 💼 **Software Engineering Intern @ Scotiabank** -- CIAM, Security Engineering
+- 🔨 Currently building **PromptSentry** -- an open-source LLM security firewall
+- 🔐 Interests: AI Security, Identity & Access Management, Security Engineering
+- 📬 **[LinkedIn](https://www.linkedin.com/in/salem-ismail/)**
 
 ---
 
@@ -33,35 +34,32 @@ When I'm not coding, I'm exploring new frameworks, experimenting with AI tooling
 
 ### Languages
 [![Python](https://skillicons.dev/icons?i=python)](https://python.org)
+[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![TypeScript](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org)
-[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com)
+[![Bash](https://skillicons.dev/icons?i=bash)](https://www.gnu.org/software/bash/)
 [![HTML5](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![SQLite](https://skillicons.dev/icons?i=sqlite)](https://www.sqlite.org)
 
 ### Frameworks & Libraries
-[![React](https://skillicons.dev/icons?i=react)](https://reactjs.org)
+[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com)
 [![Next.js](https://skillicons.dev/icons?i=nextjs)](https://nextjs.org)
-[![React Native](https://skillicons.dev/icons?i=react)](https://reactnative.dev)
-[![Flask](https://skillicons.dev/icons?i=flask)](https://flask.palletsprojects.com)
+[![React](https://skillicons.dev/icons?i=react)](https://reactjs.org)
+[![Spring](https://skillicons.dev/icons?i=spring)](https://spring.io)
 [![TailwindCSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com)
-[![Vite](https://skillicons.dev/icons?i=vite)](https://vitejs.dev)
+
+### DevOps & Cloud
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com)
+[![Azure](https://skillicons.dev/icons?i=azure)](https://azure.microsoft.com)
+[![Redis](https://skillicons.dev/icons?i=redis)](https://redis.io)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org)
+[![GitHub Actions](https://skillicons.dev/icons?i=githubactions)](https://github.com/features/actions)
+[![Firebase](https://skillicons.dev/icons?i=firebase)](https://firebase.google.com)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
-
-</div>
-
 <div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Salem-Ismail&theme=midnight-purple&hide_border=true&background=0d0d0d&fire=A855F7&ring=6d28d9&currStreakLabel=A855F7)](https://git.io/streak-stats)
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6d28d9,000000&height=100&section=footer" width="100%"/>
 </div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6d28d9,4c1d95&height=100&section=footer" width="100%"/>

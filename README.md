@@ -12,10 +12,10 @@
 
 ## 👤 About Me
 
-I started out as a full-stack developer intern at Tricode Cloud, building responsive Next.js and TypeScript interfaces, and found myself pulled toward security engineering. Since then I've administered IAM across a 250,000+ user Microsoft Entra ID environment, shipped a cross-platform React Native app for 175+ healthcare professionals, and I'm heading to Scotiabank's CIAM Security Engineering team next. What drives me most is the learning, every project is a chance to pick up something new and build it end to end.
+A developer increasingly focused on security engineering, with roots in full-stack development. I'm most interested in identity, access, and the infrastructure that quietly underpins everything else. I approach every project as an opportunity to learn something new and build it end to end, that curiosity is what drives most of what I do.
 
 - **🎓 Education:** Queen's University - Computer Science, Security Specialization
-- **💼 Experience:** Software Engineering Intern @ Scotiabank - CIAM, Security Engineering
+- **💼 Experience:** Software Engineering Intern @ Scotiabank - CIAM Security Engineering
 - **🔐 Interests:** Backend & Infrastructure, Security Engineering, and AI Security
 - **⚽ Hobbies:** football (soccer), baking, and weightlifting
 

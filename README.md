@@ -12,7 +12,9 @@
 
 ## 👤 About Me
 
-A developer increasingly focused on security engineering, with roots in full-stack development. I'm most interested in identity, access, and the infrastructure that quietly underpins everything else. I approach every project as an opportunity to learn something new and build it end to end, that curiosity is what drives most of what I do.
+Developer focused on security engineering, with a background in full-stack development. Most of my work sits around identity/access, infrastructure, and backend services. What draws me to security is the breadth; you have to understand the whole system and how it all connects to actually secure it.
+
+Mostly working in Java, Python, and TypeScript, across AWS and Azure. Always learning something new on the side.
 
 - **🎓 Education:** Queen's University - Computer Science, Security Specialization
 - **💼 Experience:** Software Engineering Intern @ Scotiabank - CIAM Security Engineering
@@ -43,10 +45,13 @@ A developer increasingly focused on security engineering, with roots in full-sta
 [![Spring](https://skillicons.dev/icons?i=spring)](https://spring.io)
 [![TailwindCSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com)
 
-### DevOps & Cloud
+### DevOps, Cloud & Tools
 
-[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com)
+[![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com)
 [![Azure](https://skillicons.dev/icons?i=azure)](https://azure.microsoft.com)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com)
+[![Linux](https://skillicons.dev/icons?i=linux)](https://www.linux.org)
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com)
 [![Redis](https://skillicons.dev/icons?i=redis)](https://redis.io)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org)
 [![GitHub Actions](https://skillicons.dev/icons?i=githubactions)](https://github.com/features/actions)
